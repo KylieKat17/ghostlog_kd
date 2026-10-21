@@ -1,0 +1,3 @@
+# Treat Markdown as UTF-8 text on all platforms.
+*.md text working-tree-encoding=UTF-8
+*.csv text eol=lf

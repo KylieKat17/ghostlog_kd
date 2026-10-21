@@ -1,0 +1,10 @@
+# Local/editor/OS material; Markdown and archives are intentionally NOT ignored by default.
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+__pycache__/
