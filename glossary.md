@@ -10,7 +10,7 @@ This file defines essential terminology, colour keys, shorthand, and conceptual 
   A one-time consciousness displacement that layered Kalliope’s late-2024 memory state over her 2019 self. No physical time travel involved.
 
 - **Linearity Preservation:**
-  The working rule that we have to live forward from January 4, 2019 and deal with consequences here. A planning principle, not proof that we have identified the mechanism. See working_hypotheses.md before using this term to win an argument.
+  The principle that the current timeline continues naturally from January 4, 2019 onward, with changes branching from the overwrite point—not from alternate universes.
 
 - **Canon-Anchor Event:**
   An outcome or milestone that Kalliope intends to *preserve exactly* as remembered—often due to long-term value, career continuity, or external historical dependency.
@@ -55,10 +55,4 @@ This file defines essential terminology, colour keys, shorthand, and conceptual 
 
 ---
 
-### 📎 Proof Traceability
-
-A confidence marker attached to an entry. “Memory-only, vivid” describes the force of the recollection; it is not independent evidence. A number can make that distinction easier to miss. Do not let it.
-
-### 🗒️ Corrections
-
-If a definition stops fitting, say what stopped fitting. Do not tidy the doubt out of the file.
+For changes to this glossary, update `index.md` and update all cross-referenced files as needed.

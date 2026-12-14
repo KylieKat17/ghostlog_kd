@@ -65,9 +65,9 @@ Start here if you want to help figure this out:
 * [`supporting_docs/theories/working_hypotheses.md`](supporting_docs/theories/working_hypotheses.md)
 * [`supporting_docs/summary/what_we_know_so_far.md`](supporting_docs/summary/what_we_know_so_far.md)
 
-Start here if you’re trying to work out where anything is:
+Start here if you’re just trying to log something without nuking my folder tree:
 
-* [`index.md`](index.md)
+* [`onboarding_git_commands.md`](onboarding_git_commands.md)
 
 We are **not** gods.
 We are **not** immune to chaos.
@@ -77,20 +77,105 @@ We are just three exhausted girls in a flat with a repo full of maybe-magic and 
 
 ---
 
-## 📁 Where things go
+## 📁 Core Folder Structure
 
-`timeline_modifications/` — What happened, what I did, and what I wrote down afterwards. Those are not always the same entry.
+```plaintext
+ghostlog_kd/
+├── README.md
+├── glossary.md
+├── markdown_for_dummies.md
+├── onboarding_git_commands.md
+├── timeline_modifications/
+│   ├── templates/
+│   ├── vYYYY.MM.DD–hhmm–description.md
+│   └── ...
+├── personal_notes/
+│   ├── kalliope/
+│   ├── kaia/
+│   ├── nisha/
+│   └── jack/                # (added Feb 2019)
+├── future_evidence/
+│   ├── 2019/
+│   ├── 2020/
+│   ├── 2021/
+│   └── ...
+├── supporting_docs/
+│   ├── raw_memory_transcripts/
+│   ├── source_confirmed_records/
+│   └── flagged_discrepancies/
+└── misc/
+    └── gui_notes/
+```
 
-`supporting_docs/` — What we think we know, what we might have misunderstood, and the theories we are trying not to marry prematurely.
+---
 
-`risk_assessments/` — The reasons “I meant well” is not an adequate field in a form.
+## 🗓️ File Naming Conventions
 
-`future_event_log/` — Dates we are waiting for. Some of them are things we are trying to leave alone.
+All timestamped logs (in `timeline_modifications/` and elsewhere) follow:
 
-`personal_directives/` — The part where I remember that I am also supposed to have a life.
+```bash
+vYYYY.MM.DD–hhmm–description.md
+```
 
-## Before closing a thread
+Example:
+```bash
+v2019.01.06–1837–soft_intervention_george.md
+```
 
-Write what actually happened. Keep what you expected beside it. If you are guessing, put the guess in the sentence instead of hoping the heading will do it for you.
+This ensures **temporal clarity**, ease of sorting, and compatibility with our `ghost log` diffing tools.
 
-And if I have marked something complete because I am tired of being frightened by it, someone please have the decency to be annoying about that.
+---
+
+## ⚠️ Access & Commit Protocols
+
+- All pushes must be staged, committed, and logged using our `ghost` alias (see [`onboarding_git_commands.md`](onboarding_git_commands.md))
+- Each log must indicate:
+  - **Who logged it**
+  - **What was changed**
+  - **When the intervention happened** (if different from commit time)
+
+Do **not** revert or reset commits without my approval. If you break something, make a panic commit and step away.
+
+---
+
+## 🖮 GUI Support
+
+> “Yes, I’m building you a GUI. No, it’s not done yet. Use the terminal until then.” – K
+
+---
+
+## 🔐 ACCESS NOTES
+
+**Encryption:**
+- Repo is locally mirrored via Syncthing with full AES-256 encryption.
+- Each contributor authenticates via SSH keypair and local vault token.
+
+**IDE Guidance:**
+- We DO NOT use VSCode.
+- Recommended: JetBrains Fleet or any Markdown editor with Git integration and autosave enabled.
+- Kaia and Nisha: if this line is confusing, ping me. I’ll explain it in English. Maybe. With tea.
+
+---
+
+## 💾 Local-Only Reminder
+
+This is **not hosted on GitHub**. All changes sync via:
+- Local NAS at the Bloomfield Square flat
+- Encrypted offline backup drives
+- Authorized devices only
+
+Collaboration is terminal-based (for now), GUI to follow.
+
+---
+
+## 🧹 Want More Context?
+
+- [glossary.md](glossary.md) – For all project-specific and time-travel-adjacent terms
+- [markdown_for_dummies.md](markdown_for_dummies.md) – Formatting crash course for non-coders
+- [onboarding_git_commands.md](onboarding_git_commands.md) – Your “ghost not git” starter pack
+
+---
+
+> _“The goal is simple: save the future, fix what can be fixed, protect Will.  
+> The timeline is flexible. But some things—some people—are non-negotiable.”_  
+> – Kalliope Dekker
